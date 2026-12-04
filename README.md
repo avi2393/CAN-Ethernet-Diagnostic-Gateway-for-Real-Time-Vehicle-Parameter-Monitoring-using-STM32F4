@@ -324,10 +324,11 @@ The W5500 is configured in firmware as `192.168.50.2`.
 
 The full project report (Black Book) is included in this repository: [Black_Book_CAN_Ethernet_Gateway.docx (1).pdf](Black_Book_CAN_Ethernet_Gateway.docx%20%281%29.pdf). Each result in it is labelled as measured, calculated or simulated.
 
-## 👨‍💻 Authors
 
-**Vinayak Desai**, **Avishkar Gadhave** ([@avi2393](https://github.com/avi2393)) and **Mahesh Kachave**
+👨‍💻 Author
 
-B.Tech – Electronics and Telecommunication Engineering, Vishwakarma Institute of Information Technology, Pune (autonomous institute affiliated to Savitribai Phule Pune University)
+Avishkar Namadev Gadhave
 
-**Guide:** Dr. Shital Raut  |  **Academic year:** 2026–2027
+B.Tech – Electronics and Telecommunication Engineering
+
+GitHub: avi2393
