@@ -1,0 +1,7 @@
+../Data/vehicle_data.c:19:13:lock	2
+../Data/vehicle_data.c:20:13:unlock	2
+../Data/vehicle_data.c:22:6:VehicleData_Init	1
+../Data/vehicle_data.c:30:6:VehicleData_SetEnv	1
+../Data/vehicle_data.c:41:6:VehicleData_SetDs	1
+../Data/vehicle_data.c:51:6:VehicleData_SetSpeed	1
+../Data/vehicle_data.c:62:6:VehicleData_Snapshot	7

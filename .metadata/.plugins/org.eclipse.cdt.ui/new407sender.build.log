@@ -1,0 +1,10 @@
+15:37:54 **** Incremental Build of configuration Debug for project new407sender ****
+make -j12 all 
+arm-none-eabi-size  new407sender.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7460	     12	   1652	   9124	   23a4	new407sender.elf
+Finished building: default.size.stdout
+ 
+
+15:37:54 Build Finished. 0 errors, 0 warnings. (took 379ms)
+

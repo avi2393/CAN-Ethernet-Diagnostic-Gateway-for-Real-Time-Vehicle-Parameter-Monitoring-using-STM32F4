@@ -1,0 +1,14 @@
+../Sensors/ds18b20/ds18b20.c:16:13:line_low	1
+../Sensors/ds18b20/ds18b20.c:17:13:line_release	1
+../Sensors/ds18b20/ds18b20.c:18:16:line_read	2
+../Sensors/ds18b20/ds18b20.c:21:17:irq_lock	1
+../Sensors/ds18b20/ds18b20.c:28:13:irq_unlock	1
+../Sensors/ds18b20/ds18b20.c:34:16:ow_reset	2
+../Sensors/ds18b20/ds18b20.c:50:13:ow_write_bit	2
+../Sensors/ds18b20/ds18b20.c:60:16:ow_read_bit	1
+../Sensors/ds18b20/ds18b20.c:75:13:ow_write_byte	2
+../Sensors/ds18b20/ds18b20.c:81:16:ow_read_byte	2
+../Sensors/ds18b20/ds18b20.c:88:16:crc8	4
+../Sensors/ds18b20/ds18b20.c:107:6:Ds18b20_Init	1
+../Sensors/ds18b20/ds18b20.c:114:18:Ds18b20_StartConversion	2
+../Sensors/ds18b20/ds18b20.c:122:18:Ds18b20_ReadTemp	5

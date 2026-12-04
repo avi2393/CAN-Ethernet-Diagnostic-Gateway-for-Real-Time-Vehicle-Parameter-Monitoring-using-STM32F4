@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;b1/Core/Src/speed.c&apos; to &apos;Speed.c&apos;" description="Rename resource &apos;speed.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/speed.c" name="Speed.c" stamp="1792587013055" updateReferences="true"/>
+</session>

@@ -1,0 +1,13 @@
+/*
+ * uart.c
+ *
+ *  Created on: Oct 27, 2026
+ *      Author: Avishkar
+ */
+#include "uart.h"
+
+void uart_init(){
+
+	RCC->APB1= Uart_En;
+
+}

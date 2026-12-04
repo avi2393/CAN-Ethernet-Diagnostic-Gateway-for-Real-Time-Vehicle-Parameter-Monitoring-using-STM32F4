@@ -1,0 +1,7 @@
+../App/Src/app_tasks.c:26:13:can_post	16	static
+../App/Src/app_tasks.c:31:6:App_Init	8	static
+../App/Src/app_tasks.c:40:6:App_CanTxTask	32	static
+../App/Src/app_tasks.c:59:6:App_SpeedTask	40	static
+../App/Src/app_tasks.c:82:6:App_BmpTask	40	static
+../App/Src/app_tasks.c:113:6:App_DsTask	40	static
+../App/Src/app_tasks.c:145:6:App_HeartbeatTask	8	static

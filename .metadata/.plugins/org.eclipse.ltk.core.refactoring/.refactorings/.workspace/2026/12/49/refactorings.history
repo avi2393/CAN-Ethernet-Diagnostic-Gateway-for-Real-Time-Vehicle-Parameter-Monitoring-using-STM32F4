@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;b1&apos; to &apos;ECU1_Sender_STM32F446RE&apos;" description="Rename resource &apos;b1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/b1" name="ECU1_Sender_STM32F446RE" stamp="1796394269566" updateReferences="true"/>
+</session>

@@ -1,0 +1,7 @@
+../Comm/can_protocol.c:14:13:msg_begin	24	static
+../Comm/can_protocol.c:21:6:CanProto_PackEnv	32	static
+../Comm/can_protocol.c:34:6:CanProto_PackDs	24	static
+../Comm/can_protocol.c:43:6:CanProto_PackSpeed	16	static
+../Comm/can_protocol.c:52:9:CanProto_UnpackEnv	24	static
+../Comm/can_protocol.c:63:9:CanProto_UnpackDs	16	static
+../Comm/can_protocol.c:70:9:CanProto_UnpackSpeed	24	static

@@ -1,0 +1,4 @@
+../Network/eth_link.c:4:9:EthLink_PhyUp	2
+../Network/eth_link.c:9:6:EthLink_Init	1
+../Network/eth_link.c:15:9:EthLink_Update	3
+../Network/eth_link.c:26:9:EthLink_IsStable	3

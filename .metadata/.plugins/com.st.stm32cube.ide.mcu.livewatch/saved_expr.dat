@@ -1,0 +1,8 @@
+ds_x100
+dsOk
+GPIOB->IDR
+GPIOB->ODR
+htim3.Instance->CNT
+txCount
+(GPIOB->IDR & 0x0001U)
+sp[1]

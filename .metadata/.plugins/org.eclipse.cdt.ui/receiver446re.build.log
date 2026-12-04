@@ -1,0 +1,10 @@
+02:29:01 **** Incremental Build of configuration Debug for project receiver446re ****
+make -j12 all 
+arm-none-eabi-size  receiver446re.elf 
+   text	   data	    bss	    dec	    hex	filename
+  57908	    524	  30500	  88932	  15b64	receiver446re.elf
+Finished building: default.size.stdout
+ 
+
+02:29:02 Build Finished. 0 errors, 0 warnings. (took 1s.119ms)
+

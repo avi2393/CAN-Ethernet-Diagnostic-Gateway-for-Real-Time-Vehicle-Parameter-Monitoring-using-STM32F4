@@ -1,0 +1,4 @@
+../Sensors/bmp280/bmp280.c:23:16:comp_temp	24	static
+../Sensors/bmp280/bmp280.c:32:17:comp_press	32	static
+../Sensors/bmp280/bmp280.c:54:17:Bmp280_Init	72	static
+../Sensors/bmp280/bmp280.c:106:17:Bmp280_Read	48	static

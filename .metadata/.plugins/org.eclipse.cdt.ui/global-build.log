@@ -1,0 +1,14 @@
+20:07:14 **** Build of configuration Debug for project b1 ****
+make -j12 all 
+arm-none-eabi-gcc "../Sensors/bmp280/bmp280.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F446xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/App/Inc" -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/Comm" -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/Sensors/bmp280" -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/Sensors/ds18b20" -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/Sensors/speed" -I"C:/Users/Avishkar/OneDrive/Desktop/Major_project/b1/Drivers_BSP" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Sensors/bmp280/bmp280.d" -MT"Sensors/bmp280/bmp280.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Sensors/bmp280/bmp280.o"
+arm-none-eabi-gcc -o "b1.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Avishkar\OneDrive\Desktop\Major_project\b1\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="b1.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: b1.elf
+ 
+arm-none-eabi-size  b1.elf 
+arm-none-eabi-objdump -h -S b1.elf  > "b1.list"
+   text	   data	    bss	    dec	    hex	filename
+  37580	    100	  30460	  68140	  10a2c	b1.elf
+Finished building: default.size.stdout
+ 
+Finished building: b1.list
+ 

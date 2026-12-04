@@ -1,0 +1,4 @@
+../Comm/can_bus.c:11:17:CanBus_Init	16	static
+../Comm/can_bus.c:18:17:CanBus_Send	48	static
+../Comm/can_bus.c:46:10:CanBus_GetSentCount	4	static
+../Comm/can_bus.c:47:10:CanBus_GetDropCount	4	static

@@ -1,0 +1,10 @@
+14:45:10 **** Incremental Build of configuration Debug for project Vehicle_CAN_F446_Transmitter ****
+make -j12 all 
+arm-none-eabi-size  Vehicle_CAN_F446_Transmitter.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15356	    104	   2064	  17524	   4474	Vehicle_CAN_F446_Transmitter.elf
+Finished building: default.size.stdout
+ 
+
+14:45:11 Build Finished. 0 errors, 0 warnings. (took 370ms)
+

@@ -1,0 +1,6 @@
+../Sensors/speed/speed.c:19:16:adc_read_once	3
+../Sensors/speed/speed.c:34:6:Speed_Init	1
+../Sensors/speed/speed.c:42:9:Speed_Update	8
+../Sensors/speed/speed.c:82:10:Speed_GetAdc	1
+../Sensors/speed/speed.c:83:10:Speed_GetKmhX10	1
+../Sensors/speed/speed.c:84:10:Speed_GetRpm	1

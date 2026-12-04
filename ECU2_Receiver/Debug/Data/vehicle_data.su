@@ -1,0 +1,7 @@
+../Data/vehicle_data.c:19:13:lock	8	static
+../Data/vehicle_data.c:20:13:unlock	8	static
+../Data/vehicle_data.c:22:6:VehicleData_Init	24	static
+../Data/vehicle_data.c:30:6:VehicleData_SetEnv	24	static
+../Data/vehicle_data.c:41:6:VehicleData_SetDs	24	static
+../Data/vehicle_data.c:51:6:VehicleData_SetSpeed	24	static
+../Data/vehicle_data.c:62:6:VehicleData_Snapshot	24	static

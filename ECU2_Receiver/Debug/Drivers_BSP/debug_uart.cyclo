@@ -1,0 +1,4 @@
+../Drivers_BSP/debug_uart.c:12:6:Log_Init	1
+../Drivers_BSP/debug_uart.c:18:13:tx	4
+../Drivers_BSP/debug_uart.c:31:6:Log_Print	3
+../Drivers_BSP/debug_uart.c:37:6:Log_Printf	4

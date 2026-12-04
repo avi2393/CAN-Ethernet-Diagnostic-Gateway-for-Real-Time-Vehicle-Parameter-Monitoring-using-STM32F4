@@ -1,0 +1,11 @@
+../Network/w5500_port.c:14:13:cs_sel	8	static
+../Network/w5500_port.c:15:13:cs_desel	8	static
+../Network/w5500_port.c:17:16:spi_rb	24	static
+../Network/w5500_port.c:24:13:spi_wb	16	static
+../Network/w5500_port.c:25:13:spi_rb_burst	16	static
+../Network/w5500_port.c:26:13:spi_wb_burst	16	static
+../Network/w5500_port.c:28:9:W5500Port_Init	72	static
+../Network/w5500_port.c:71:9:W5500Port_Version	8	static
+../Network/w5500_port.c:76:9:W5500Port_IsConfigured	16	static
+../Network/w5500_port.c:85:9:W5500Port_Recover	8	static
+../Network/w5500_port.c:90:6:W5500Port_ReadIp	16	static

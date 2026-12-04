@@ -1,0 +1,3 @@
+../Comm/can_rx.c:10:19:CanRx_Init	56	static
+../Comm/can_rx.c:37:12:CanRx_Receive	16	static
+../Comm/can_rx.c:44:6:HAL_CAN_RxFifo0MsgPendingCallback	64	static
