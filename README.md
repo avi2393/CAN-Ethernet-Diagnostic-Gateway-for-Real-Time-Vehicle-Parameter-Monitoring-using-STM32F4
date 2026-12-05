@@ -1,4 +1,4 @@
-# CAN-Ethernet Diagnostic Gateway for Real-Time Vehicle Parameter Monitoring using STM32F4
+<img width="941" height="617" alt="image" src="https://github.com/user-attachments/assets/5449503f-2e28-47bb-b53c-a95a0e21a5ba" /># CAN-Ethernet Diagnostic Gateway for Real-Time Vehicle Parameter Monitoring using STM32F4
 
 ## 📌 Project Overview
 
@@ -176,6 +176,9 @@ Example of the server log and parsed values:
 | Recovery test | Ethernet re-initialisation successful, POST resumed | Measured |
 
 At one request every 2 s, 853 s of uptime would give about 426 requests, and the dashboard counted 407. The capture cannot tell whether the counter started late or some intervals were lost; a loss figure needs counters on both the gateway and the server.
+
+<img width="941" height="617" alt="image" src="https://github.com/user-attachments/assets/a7103c59-58c3-4c68-bcb4-030cdd94b694" />
+
 
 ### CAN Bus Load (calculated, not measured)
 
